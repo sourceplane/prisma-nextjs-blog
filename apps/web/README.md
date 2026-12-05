@@ -1,6 +1,6 @@
 # @app/web — the blog on Cloudflare Workers
 
-Vercel's [Fullstack Blog with Next.js + Prisma](https://vercel.com/templates/next.js/fullstack-prisma-nextjs-blog)
+Vercel's Fullstack Blog with Next.js + Prisma
 template, https://github.com/prisma/fullstack-prisma-nextjs-blog: a public
 feed of published posts, drafts, a post page in Markdown, and GitHub
 sign-in through [next-auth](https://next-auth.js.org) with its Prisma
